@@ -1,0 +1,604 @@
+{
+  "students": [
+    {
+      "id": 1,
+      "name": "Rahul Sharma",
+      "email": "rahul@gmail.com",
+      "phone": "9876543210"
+    },
+    {
+      "id": 2,
+      "name": "Priya Patel",
+      "email": "priya@gmail.com",
+      "phone": "9123456789"
+    },
+    {
+      "id": 3,
+      "name": "Amit Verma",
+      "email": "amit@gmail.com",
+      "phone": "9988776655"
+    },
+    {
+      "id": 4,
+      "name": "Neha Singh",
+      "email": "neha@gmail.com",
+      "phone": "9012345678"
+    },
+    {
+      "id": 5,
+      "name": "Vikram Joshi",
+      "email": "vikram@gmail.com",
+      "phone": "9876501234"
+    },
+    {
+      "id": 6,
+      "name": "Sonal Mehta",
+      "email": "sonal@gmail.com",
+      "phone": "9123409876"
+    },
+    {
+      "id": 7,
+      "name": "Rohan Gupta",
+      "email": "rohan@gmail.com",
+      "phone": "9987601234"
+    },
+    {
+      "id": 8,
+      "name": "Anjali Rao",
+      "email": "anjali@gmail.com",
+      "phone": "9012309876"
+    },
+    {
+      "id": 9,
+      "name": "Karan Malhotra",
+      "email": "karan@gmail.com",
+      "phone": "9876012345"
+    },
+    {
+      "id": 10,
+      "name": "Divya Nair",
+      "email": "divya@gmail.com",
+      "phone": "9123098765"
+    },
+    {
+      "id": 11,
+      "name": "Aakash Jain",
+      "email": "amit@gmail.com",
+      "phone": "9000000001"
+    },
+    {
+      "id": 12,
+      "name": "Pooja Shah",
+      "email": "amit@gmail.com",
+      "phone": "9000000002"
+    },
+    {
+      "id": 13,
+      "name": "Nikhil Patel",
+      "email": "amit@gmail.com",
+      "phone": "9000000003"
+    },
+    {
+      "id": 14,
+      "name": "Mehul Desai",
+      "email": "amit@gmail.com",
+      "phone": "9000000004"
+    },
+    {
+      "id": 15,
+      "name": "Riya Kapoor",
+      "email": "amit@gmail.com",
+      "phone": "9000000005"
+    },
+    {
+      "id": 16,
+      "name": "Suresh Yadav",
+      "email": "amit@gmail.com",
+      "phone": "9000000006"
+    },
+    {
+      "id": 17,
+      "name": "Kavita Joshi",
+      "email": "amit@gmail.com",
+      "phone": "9000000007"
+    },
+    {
+      "id": 18,
+      "name": "Manish Kumar",
+      "email": "amit@gmail.com",
+      "phone": "9000000008"
+    },
+    {
+      "id": 19,
+      "name": "Sneha Iyer",
+      "email": "amit@gmail.com",
+      "phone": "9000000009"
+    },
+    {
+      "id": 20,
+      "name": "Deepak Chauhan",
+      "email": "amit@gmail.com",
+      "phone": "9000000010"
+    },
+    {
+      "id": 21,
+      "name": "Harsh Vora",
+      "email": "amit@gmail.com",
+      "phone": "9000000011"
+    },
+    {
+      "id": 22,
+      "name": "Komal Trivedi",
+      "email": "amit@gmail.com",
+      "phone": "9000000012"
+    },
+    {
+      "id": 23,
+      "name": "Jay Patel",
+      "email": "amit@gmail.com",
+      "phone": "9000000013"
+    },
+    {
+      "id": 24,
+      "name": "Alok Mishra",
+      "email": "amit@gmail.com",
+      "phone": "9000000014"
+    },
+    {
+      "id": 25,
+      "name": "Bhavya Shah",
+      "email": "amit@gmail.com",
+      "phone": "9000000015"
+    },
+    {
+      "id": 26,
+      "name": "Nisha Pandey",
+      "email": "amit@gmail.com",
+      "phone": "9000000016"
+    },
+    {
+      "id": 27,
+      "name": "Tushar Meena",
+      "email": "amit@gmail.com",
+      "phone": "9000000017"
+    },
+    {
+      "id": 28,
+      "name": "Kiran Solanki",
+      "email": "amit@gmail.com",
+      "phone": "9000000018"
+    },
+    {
+      "id": 29,
+      "name": "Rakesh Rawat",
+      "email": "amit@gmail.com",
+      "phone": "9000000019"
+    },
+    {
+      "id": 30,
+      "name": "Payal Saxena",
+      "email": "amit@gmail.com",
+      "phone": "9000000020"
+    },
+    {
+      "id": 31,
+      "name": "Yash Agrawal",
+      "email": "amit@gmail.com",
+      "phone": "9000000021"
+    },
+    {
+      "id": 32,
+      "name": "Aditi Kulkarni",
+      "email": "amit@gmail.com",
+      "phone": "9000000022"
+    },
+    {
+      "id": 33,
+      "name": "Mohit Bansal",
+      "email": "amit@gmail.com",
+      "phone": "9000000023"
+    },
+    {
+      "id": 34,
+      "name": "Ishita Goyal",
+      "email": "amit@gmail.com",
+      "phone": "9000000024"
+    },
+    {
+      "id": 35,
+      "name": "Sanjay Arora",
+      "email": "amit@gmail.com",
+      "phone": "9000000025"
+    },
+    {
+      "id": 36,
+      "name": "Ritu Malviya",
+      "email": "amit@gmail.com",
+      "phone": "9000000026"
+    },
+    {
+      "id": 37,
+      "name": "Ankit Tyagi",
+      "email": "amit@gmail.com",
+      "phone": "9000000027"
+    },
+    {
+      "id": 38,
+      "name": "Pankaj Soni",
+      "email": "amit@gmail.com",
+      "phone": "9000000028"
+    },
+    {
+      "id": 39,
+      "name": "Neelam Choudhary",
+      "email": "amit@gmail.com",
+      "phone": "9000000029"
+    },
+    {
+      "id": 40,
+      "name": "Varun Khanna",
+      "email": "amit@gmail.com",
+      "phone": "9000000030"
+    },
+    {
+      "id": 41,
+      "name": "Simran Kaur",
+      "email": "amit@gmail.com",
+      "phone": "9000000031"
+    },
+    {
+      "id": 42,
+      "name": "Arjun Rana",
+      "email": "amit@gmail.com",
+      "phone": "9000000032"
+    },
+    {
+      "id": 43,
+      "name": "Kajal Verma",
+      "email": "amit@gmail.com",
+      "phone": "9000000033"
+    },
+    {
+      "id": 44,
+      "name": "Naveen Shetty",
+      "email": "amit@gmail.com",
+      "phone": "9000000034"
+    },
+    {
+      "id": 45,
+      "name": "Swati Bhat",
+      "email": "amit@gmail.com",
+      "phone": "9000000035"
+    },
+    {
+      "id": 46,
+      "name": "Rohit Nair",
+      "email": "amit@gmail.com",
+      "phone": "9000000036"
+    },
+    {
+      "id": 47,
+      "name": "Ashish Dubey",
+      "email": "amit@gmail.com",
+      "phone": "9000000037"
+    },
+    {
+      "id": 48,
+      "name": "Pallavi Kulkarni",
+      "email": "amit@gmail.com",
+      "phone": "9000000038"
+    },
+    {
+      "id": 49,
+      "name": "Gaurav Negi",
+      "email": "amit@gmail.com",
+      "phone": "9000000039"
+    },
+    {
+      "id": 50,
+      "name": "Sheetal Patil",
+      "email": "amit@gmail.com",
+      "phone": "9000000040"
+    },
+    {
+      "id": 51,
+      "name": "Umesh Pawar",
+      "email": "amit@gmail.com",
+      "phone": "9000000041"
+    },
+    {
+      "id": 52,
+      "name": "Rupali Jadhav",
+      "email": "amit@gmail.com",
+      "phone": "9000000042"
+    },
+    {
+      "id": 53,
+      "name": "Aman Khan",
+      "email": "amit@gmail.com",
+      "phone": "9000000043"
+    },
+    {
+      "id": 54,
+      "name": "Farhan Shaikh",
+      "email": "amit@gmail.com",
+      "phone": "9000000044"
+    },
+    {
+      "id": 55,
+      "name": "Imran Pathan",
+      "email": "amit@gmail.com",
+      "phone": "9000000045"
+    },
+    {
+      "id": 56,
+      "name": "Salman Qureshi",
+      "email": "amit@gmail.com",
+      "phone": "9000000046"
+    },
+    {
+      "id": 57,
+      "name": "Nitin Lohar",
+      "email": "amit@gmail.com",
+      "phone": "9000000047"
+    },
+    {
+      "id": 58,
+      "name": "Prakash Mali",
+      "email": "amit@gmail.com",
+      "phone": "9000000048"
+    },
+    {
+      "id": 59,
+      "name": "Hemant Bhoi",
+      "email": "amit@gmail.com",
+      "phone": "9000000049"
+    },
+    {
+      "id": 60,
+      "name": "Darshan Parmar",
+      "email": "amit@gmail.com",
+      "phone": "9000000050"
+    },
+    {
+      "id": 61,
+      "name": "Kishan Rathod",
+      "email": "amit@gmail.com",
+      "phone": "9000000051"
+    },
+    {
+      "id": 62,
+      "name": "Paresh Makwana",
+      "email": "amit@gmail.com",
+      "phone": "9000000052"
+    },
+    {
+      "id": 63,
+      "name": "Jignesh Patel",
+      "email": "amit@gmail.com",
+      "phone": "9000000053"
+    },
+    {
+      "id": 64,
+      "name": "Hitesh Vyas",
+      "email": "amit@gmail.com",
+      "phone": "9000000054"
+    },
+    {
+      "id": 65,
+      "name": "Chirag Panchal",
+      "email": "amit@gmail.com",
+      "phone": "9000000055"
+    },
+    {
+      "id": 66,
+      "name": "Rajesh Thakor",
+      "email": "amit@gmail.com",
+      "phone": "9000000056"
+    },
+    {
+      "id": 67,
+      "name": "Mahesh Chaudhary",
+      "email": "amit@gmail.com",
+      "phone": "9000000057"
+    },
+    {
+      "id": 68,
+      "name": "Vimal Prajapati",
+      "email": "amit@gmail.com",
+      "phone": "9000000058"
+    },
+    {
+      "id": 69,
+      "name": "Kalpesh Patel",
+      "email": "amit@gmail.com",
+      "phone": "9000000059"
+    },
+    {
+      "id": 70,
+      "name": "Hardik Modi",
+      "email": "amit@gmail.com",
+      "phone": "9000000060"
+    },
+    {
+      "id": 71,
+      "name": "Jatin Shah",
+      "email": "amit@gmail.com",
+      "phone": "9000000061"
+    },
+    {
+      "id": 72,
+      "name": "Smit Dave",
+      "email": "amit@gmail.com",
+      "phone": "9000000062"
+    },
+    {
+      "id": 73,
+      "name": "Ravi Trivedi",
+      "email": "amit@gmail.com",
+      "phone": "9000000063"
+    },
+    {
+      "id": 74,
+      "name": "Bhargav Joshi",
+      "email": "amit@gmail.com",
+      "phone": "9000000064"
+    },
+    {
+      "id": 75,
+      "name": "Keyur Bhatt",
+      "email": "amit@gmail.com",
+      "phone": "9000000065"
+    },
+    {
+      "id": 76,
+      "name": "Anand Iyer",
+      "email": "amit@gmail.com",
+      "phone": "9000000066"
+    },
+    {
+      "id": 77,
+      "name": "Pranav Kulkarni",
+      "email": "amit@gmail.com",
+      "phone": "9000000067"
+    },
+    {
+      "id": 78,
+      "name": "Sagar Naik",
+      "email": "amit@gmail.com",
+      "phone": "9000000068"
+    },
+    {
+      "id": 79,
+      "name": "Tejas More",
+      "email": "amit@gmail.com",
+      "phone": "9000000069"
+    },
+    {
+      "id": 80,
+      "name": "Amol Deshpande",
+      "email": "amit@gmail.com",
+      "phone": "9000000070"
+    },
+    {
+      "id": 81,
+      "name": "Ritesh Shinde",
+      "email": "amit@gmail.com",
+      "phone": "9000000071"
+    },
+    {
+      "id": 82,
+      "name": "Akshay Patil",
+      "email": "amit@gmail.com",
+      "phone": "9000000072"
+    },
+    {
+      "id": 83,
+      "name": "Nilesh Pawar",
+      "email": "amit@gmail.com",
+      "phone": "9000000073"
+    },
+    {
+      "id": 84,
+      "name": "Sachin Jadhav",
+      "email": "amit@gmail.com",
+      "phone": "9000000074"
+    },
+    {
+      "id": 85,
+      "name": "Ganesh Bhosale",
+      "email": "amit@gmail.com",
+      "phone": "9000000075"
+    },
+    {
+      "id": 86,
+      "name": "Pratik Kumbhar",
+      "email": "amit@gmail.com",
+      "phone": "9000000076"
+    },
+    {
+      "id": 87,
+      "name": "Sanjay Pawar",
+      "email": "amit@gmail.com",
+      "phone": "9000000077"
+    },
+    {
+      "id": 88,
+      "name": "Vikas Patole",
+      "email": "amit@gmail.com",
+      "phone": "9000000078"
+    },
+    {
+      "id": 89,
+      "name": "Shubham More",
+      "email": "amit@gmail.com",
+      "phone": "9000000079"
+    },
+    {
+      "id": 90,
+      "name": "Kunal Gawade",
+      "email": "amit@gmail.com",
+      "phone": "9000000080"
+    },
+    {
+      "id": 91,
+      "name": "Ajay Salunkhe",
+      "email": "amit@gmail.com",
+      "phone": "9000000081"
+    },
+    {
+      "id": 92,
+      "name": "Dinesh Kadam",
+      "email": "amit@gmail.com",
+      "phone": "9000000082"
+    },
+    {
+      "id": 93,
+      "name": "Rohidas Bansode",
+      "email": "amit@gmail.com",
+      "phone": "9000000083"
+    },
+    {
+      "id": 94,
+      "name": "Sunil Kamble",
+      "email": "amit@gmail.com",
+      "phone": "9000000084"
+    },
+    {
+      "id": 95,
+      "name": "Balaji Shirsat",
+      "email": "amit@gmail.com",
+      "phone": "9000000085"
+    },
+    {
+      "id": 96,
+      "name": "Mangesh Patil",
+      "email": "amit@gmail.com",
+      "phone": "9000000086"
+    },
+    {
+      "id": 97,
+      "name": "Datta Jadhav",
+      "email": "amit@gmail.com",
+      "phone": "9000000087"
+    },
+    {
+      "id": 98,
+      "name": "Shankar More",
+      "email": "amit@gmail.com",
+      "phone": "9000000088"
+    },
+    {
+      "id": 99,
+      "name": "Vinod Pawar",
+      "email": "amit@gmail.com",
+      "phone": "9000000089"
+    },
+    {
+      "id": 100,
+      "name": "Santosh Patil",
+      "email": "amit@gmail.com",
+      "phone": "9000000090"
+    }
+  ]
+}
